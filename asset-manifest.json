@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/company-wepsite/static/css/main.be3eb543.css",
+    "main.js": "/company-wepsite/static/js/main.454c036a.js",
+    "static/js/453.1f309334.chunk.js": "/company-wepsite/static/js/453.1f309334.chunk.js",
+    "index.html": "/company-wepsite/index.html",
+    "main.be3eb543.css.map": "/company-wepsite/static/css/main.be3eb543.css.map",
+    "main.454c036a.js.map": "/company-wepsite/static/js/main.454c036a.js.map",
+    "453.1f309334.chunk.js.map": "/company-wepsite/static/js/453.1f309334.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.be3eb543.css",
+    "static/js/main.454c036a.js"
+  ]
+}
